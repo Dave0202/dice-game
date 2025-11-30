@@ -1,0 +1,55 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+.container{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+position: relative;
+}
+
+.total-box{
+  background-color: blue;
+  color: white;
+  position: absolute;
+  right: 5rem;
+  top: 3rem;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+}
+
+.game-box{
+  width: 30rem;
+  height: 15rem;
+  background-color: red;
+}
+.btns-box{
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 2rem;
+  /* border-bottom: 2px solid white; */
+}
+
+.btns-box > button{
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  border-radius: 0.5rem;
+}
+.dice-box{
+  display: flex;
+  justify-content: center;
+}
+
+.message-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+
+}
